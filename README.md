@@ -1,5 +1,7 @@
 # Airline On-Time Performance & Cascading Hub-Delay Cockpit
 
+**Live Streamlit App:** [https://pritampalit-official-airline-hub-cascading-delay-coc-app-xpkjk8.streamlit.app/](https://pritampalit-official-airline-hub-cascading-delay-coc-app-xpkjk8.streamlit.app/)
+
 An end-to-end **SQL (DuckDB) + Python + Tableau Public + Streamlit** aviation operations cockpit that decomposes flight delays into **Root-Cause Origin Delays** vs **Inherited Turnaround Cascades** across sequential daily aircraft tail rotations (`tail_num`), benchmarks **Hub × Departure Hour** congestion (`{FIXED [Origin_Airport], [Dep_Hour] : AVG([Dep_Delay])}`), and models a **Turnaround Buffer What-If Simulator** (`+5` to `+20 mins`).
 
 ![Tail-Chain Delay Decomposition](images/01_cascade_decomposition_by_leg.png)
